@@ -1,0 +1,22 @@
+{
+  "song_id": 1,
+  "bpm": 120,
+  "tuning": [64, 59, 55, 50, 45, 40],
+  "capo": 0,
+  "notes": [
+    {"start_ms": 0,    "duration_ms": 500,  "string": 5, "fret": 3},
+    {"start_ms": 500,  "duration_ms": 500,  "string": 4, "fret": 0},
+    {"start_ms": 1000, "duration_ms": 500,  "string": 4, "fret": 2},
+    {"start_ms": 1500, "duration_ms": 500,  "string": 4, "fret": 3},
+    {"start_ms": 2000, "duration_ms": 500,  "string": 3, "fret": 0},
+    {"start_ms": 2500, "duration_ms": 500,  "string": 3, "fret": 2},
+    {"start_ms": 3000, "duration_ms": 250,  "string": 2, "fret": 0},
+    {"start_ms": 3250, "duration_ms": 250,  "string": 2, "fret": 1, "flags": ["legato"]},
+    {"start_ms": 3500, "duration_ms": 500,  "string": 2, "fret": 1, "flags": ["tremolo"]},
+    {"start_ms": 4000, "duration_ms": 2000, "string": 5, "fret": 3},
+    {"start_ms": 4000, "duration_ms": 2000, "string": 4, "fret": 2},
+    {"start_ms": 4000, "duration_ms": 2000, "string": 3, "fret": 0},
+    {"start_ms": 4000, "duration_ms": 2000, "string": 2, "fret": 1},
+    {"start_ms": 4000, "duration_ms": 2000, "string": 1, "fret": 0}
+  ]
+}
