@@ -7,7 +7,15 @@ them. No PlatformIO or board needed.
 make -C firmware/test/host                      # build and run
 make -C firmware/test/host ARGS=--cases=200     # bigger Monte Carlo run
 make -C firmware/test/host wavs                 # write example WAVs to build/
+make -C firmware/test/host capture              # capture protocol and recorder tool
 ```
+
+The `capture` target builds `capture_sim`, a simulated capture board that runs
+the real `firmware/lib/capture` code with stdin and stdout as its serial port
+and synthesized placeholder audio as its ADC. `tools/m1_rig/record.py selftest`
+then records from it, writes a manifest, and replays the result through the
+note checker. It needs Python 3 and takes about 20 seconds because the
+simulator runs in real time.
 
 ## The audio is synthesized placeholder data
 

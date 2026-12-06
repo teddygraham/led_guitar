@@ -1,23 +1,27 @@
 # firmware/
 
 ESP32-S3 firmware: note checker, LED engine, song clock, BLE service.
-Implements `docs/spec/`. Board: ESP32-S3-DevKitC-1 on the bench.
+Implements `docs/spec/`. Board: ESP32-S3-DevKitC-1 style clone with an N16R8
+module (16 MB flash, 8 MB octal PSRAM) on the bench.
 
 ## Layout
 
 ```
-platformio.ini        board and build settings (skeleton, not built yet)
-src/                  device entry point and drivers
+platformio.ini        board and build settings (not built yet)
+src/                  device entry point; for now the M1 bench capture tool
+src/board_pins.h      every pin number, from docs/spec/pin-map.md
 lib/note_checker/     portable C++ DSP core, no hardware dependencies
+lib/capture/          portable capture FIFO and USB-serial protocol (M1 bench)
 test/host/            host unit tests (plain Makefile + g++), see its README
 ```
 
 ## Commands
 
 ```
-pio run                 # build for the board
-pio run -t upload       # flash over USB
-make -C test/host       # host unit tests, no board needed
+pio run -e m1-capture             # build the M1 capture tool
+pio run -e m1-capture -t upload   # flash over the native USB port
+make -C test/host                 # host unit tests, no board needed
+make -C test/host capture         # capture protocol and recorder tool, simulated board
 ```
 
 ## Rules

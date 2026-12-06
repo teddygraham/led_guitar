@@ -1,15 +1,17 @@
 # ESP32-S3 pin map (draft)
 
-Target board for the bench: **ESP32-S3-DevKitC-1**. This map is a draft for
-dev-board wiring. Nothing has been wired or tested, and the ADC part is not
-chosen yet. Change it here first, then in firmware.
+Target board for the bench: **ESP32-S3-DevKitC-1** (Eric's boards are clones
+with an N16R8 module: 16 MB flash, 8 MB octal PSRAM). This map is a draft for
+dev-board wiring. Nothing has been wired or tested. The M1 ADC is a PCM1808
+stereo board; the six-channel ADC is not chosen yet. Change it here first,
+then in firmware (`firmware/src/board_pins.h`).
 
 ## Assignments
 
 | GPIO | Signal | Direction | Notes |
 | --- | --- | --- | --- |
 | 1 | `VBAT_SENSE` | analog in | ADC1_CH0, battery through a resistor divider. Not needed before M7 |
-| 4 | `I2S_MCLK` | out | Master clock to the ADC, if the ADC needs one |
+| 4 | `I2S_MCLK` | out | Master clock to the ADC. The PCM1808 needs it (its SCK pin, 256 × the sample rate) |
 | 5 | `I2S_BCLK` | out | Bit clock |
 | 6 | `I2S_WS` | out | Word select (frame sync in TDM mode) |
 | 7 | `I2S_DIN` | in | ADC data into the MCU |
@@ -24,8 +26,9 @@ chosen yet. Change it here first, then in firmware.
 
 Audio by milestone:
 
-- **M1 (two strings):** one stereo I2S ADC on `I2S_BCLK`, `I2S_WS`, `I2S_DIN`
-  (plus `I2S_MCLK` if the board needs it).
+- **M1 (two strings):** a PCM1808 board in slave mode on `I2S_MCLK`,
+  `I2S_BCLK`, `I2S_WS` and `I2S_DIN`, 48 kHz, 24-bit I2S in 32-bit slots.
+  Left input is audio channel 0. Wiring: `hardware/preamp/README.md`.
 - **M4 (six strings):** the ESP32-S3 has two I2S controllers and each has one
   data input, so six channels need an ADC that outputs TDM on one data line.
   Three separate stereo I2S ADCs will not fit *(my reading of the chip's I2S
@@ -90,7 +93,7 @@ that table changes when the layout changes.
 
 ## Open items
 
-- ADC part and sample rate (M1 decides for two channels, M4 for six).
+- ADC part and sample rate for six channels (M4). M1 uses a PCM1808 at 48 kHz.
 - Whether the audio front end needs its own LDO enable pin.
 - 21 or 22 frets.
 - Final pin map for the custom carrier board (M6) may differ from this one.
