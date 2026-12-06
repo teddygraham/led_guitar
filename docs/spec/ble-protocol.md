@@ -79,6 +79,18 @@ across `LOAD`.
   `start_ms` and `loop_count` goes up by one. `start_ms < end_ms` is required.
 - **End of song.** At `duration_ms` (loop off) the guitar pauses and sends a
   `STATUS` with state `PAUSED` and `position_ms == duration_ms`.
+  `PLAY` at the end of the song is acked `OK` and the guitar stays paused;
+  the app seeks first.
+- **Current song removed.** If `UPLOAD_END` replaces the current song or
+  `DELETE_SONG` deletes it, the guitar unloads it (state `no song`,
+  `song_id` 0). The app sends `LOAD` again.
+- **Scoring in follow mode.** Each scored event ends with exactly one final
+  `NOTE_RESULT`, hit or miss. A wrong fret on the right string inside the
+  window is reported as `wrong note` but does not close the event: the player
+  can still hit it before the window ends, otherwise a miss follows. The app
+  decides how to score an event that had a wrong note first. *(Guess: chosen
+  because wrong-note detection will be less reliable than confirming the
+  expected note. Revisit after M1 measurements.)*
 - **Modes.** *Follow*: the clock runs and notes are scored as they pass.
   *Wait*: the clock stops at each note's `start_ms` until the note (or every
   note of the chord) is confirmed; state shows `WAITING`. *Listen*: lights
@@ -155,8 +167,8 @@ notification.
 | 3 | 1 | `played_fret` | For a wrong note, the fret detected on that string; `0xFF` if unknown or not relevant |
 | 4 | 2 | `offset_ms` | i16, real milliseconds, played minus expected. Negative is early. `0` for a miss |
 
-In wait mode a wrong note may be reported several times for one event before
-the hit.
+In both follow and wait mode, `wrong note` records may come before an event's
+final hit or miss, more than once.
 
 ### `0x03 ACK`
 

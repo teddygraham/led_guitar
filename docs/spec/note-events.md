@@ -74,6 +74,9 @@ A 1,000-note song is 8,032 bytes.
    `events_crc32`, string 0 to 5 and fret range. Reject anything else with
    `BAD_FORMAT` or `CRC_MISMATCH`.
 
+8. **Ties.** An encoder may merge tied notes into one longer event instead
+   of using `TIE`. The guitar accepts both.
+
 ## Known limits of v1 (to revisit at M5, techniques)
 
 - Bend amount, slide direction for slides in from nowhere, vibrato and
