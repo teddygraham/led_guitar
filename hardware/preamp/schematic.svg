@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1080" width="1000" height="1080">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="30.0" y="34.0" font-size="18" text-anchor="start" fill="#111" font-weight="bold" font-family="Helvetica,Arial,sans-serif">M1 two-coil preamp: MCP6022, 5 V single supply</text>
+<text x="30.0" y="56.0" font-size="13" text-anchor="start" fill="#333" font-weight="normal" font-family="Helvetica,Arial,sans-serif">Gain = 1 + Rf / Rg.  Rf 22k: gain 23.  Rf 47k: gain 48.  (22k and 47k in parallel: 16.  In series: 70.)</text>
+<text x="30.0" y="96.0" font-size="14" text-anchor="start" fill="#111" font-weight="bold" font-family="Helvetica,Arial,sans-serif">Supply and 2.5 V reference</text>
+<text x="60.0" y="124.0" font-size="13" text-anchor="middle" fill="#b02a37" font-weight="bold" font-family="Helvetica,Arial,sans-serif">+5V</text>
+<line x1="60.0" y1="128.0" x2="60.0" y2="144.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<rect x="53.0" y="154.0" width="14.0" height="36.0" stroke="#111" fill="#fff" stroke-width="1.6" rx="0"/>
+<line x1="60.0" y1="144.0" x2="60.0" y2="154.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="60.0" y1="190.0" x2="60.0" y2="200.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="72.0" y="176.0" font-size="12" text-anchor="start" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">R1 100k</text>
+<circle cx="60.0" cy="200.0" r="3.0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="53.0" y="210.0" width="14.0" height="36.0" stroke="#111" fill="#fff" stroke-width="1.6" rx="0"/>
+<line x1="60.0" y1="200.0" x2="60.0" y2="210.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="60.0" y1="246.0" x2="60.0" y2="256.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="72.0" y="232.0" font-size="12" text-anchor="start" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">R2 100k</text>
+<line x1="60.0" y1="256.0" x2="60.0" y2="264.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="50.0" y1="264.0" x2="70.0" y2="264.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="54.0" y1="268.0" x2="66.0" y2="268.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="58.0" y1="272.0" x2="62.0" y2="272.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="60.0" y1="200.0" x2="210.0" y2="200.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="170.0" y1="200.0" x2="170.0" y2="224.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="170.0" y1="232.0" x2="170.0" y2="256.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="159.0" y1="224.0" x2="181.0" y2="224.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<line x1="159.0" y1="232.0" x2="181.0" y2="232.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<text x="154.0" y="220.0" font-size="13" text-anchor="end" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">+</text>
+<text x="186.0" y="232.0" font-size="12" text-anchor="start" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">C1 22 µF</text>
+<circle cx="170.0" cy="200.0" r="3.0" fill="#111" stroke="none" stroke-width="1"/>
+<line x1="170.0" y1="256.0" x2="170.0" y2="264.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="160.0" y1="264.0" x2="180.0" y2="264.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="164.0" y1="268.0" x2="176.0" y2="268.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="168.0" y1="272.0" x2="172.0" y2="272.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<text x="216.0" y="204.0" font-size="13" text-anchor="start" fill="#0a58ca" font-weight="bold" font-family="Helvetica,Arial,sans-serif">VREF (2.5 V)</text>
+<text x="420.0" y="124.0" font-size="13" text-anchor="middle" fill="#b02a37" font-weight="bold" font-family="Helvetica,Arial,sans-serif">+5V</text>
+<line x1="420.0" y1="128.0" x2="420.0" y2="150.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="420.0" y1="150.0" x2="570.0" y2="150.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="420.0" y1="150.0" x2="420.0" y2="174.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="420.0" y1="182.0" x2="420.0" y2="206.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="409.0" y1="174.0" x2="431.0" y2="174.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<line x1="409.0" y1="182.0" x2="431.0" y2="182.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<text x="436.0" y="182.0" font-size="12" text-anchor="start" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">C2 100 nF</text>
+<line x1="420.0" y1="206.0" x2="420.0" y2="214.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="410.0" y1="214.0" x2="430.0" y2="214.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="414.0" y1="218.0" x2="426.0" y2="218.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="418.0" y1="222.0" x2="422.0" y2="222.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="570.0" y1="150.0" x2="570.0" y2="174.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="570.0" y1="182.0" x2="570.0" y2="206.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="559.0" y1="174.0" x2="581.0" y2="174.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<line x1="559.0" y1="182.0" x2="581.0" y2="182.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<text x="554.0" y="170.0" font-size="13" text-anchor="end" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">+</text>
+<text x="586.0" y="182.0" font-size="12" text-anchor="start" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">C5 22 µF</text>
+<line x1="570.0" y1="206.0" x2="570.0" y2="214.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="560.0" y1="214.0" x2="580.0" y2="214.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="564.0" y1="218.0" x2="576.0" y2="218.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="568.0" y1="222.0" x2="572.0" y2="222.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<text x="710.0" y="160.0" font-size="12" text-anchor="start" fill="#333" font-weight="normal" font-family="Helvetica,Arial,sans-serif">U1 pin 8 = +5V, pin 4 = GND.</text>
+<text x="710.0" y="178.0" font-size="12" text-anchor="start" fill="#333" font-weight="normal" font-family="Helvetica,Arial,sans-serif">C2 right at the chip.</text>
+<text x="710.0" y="196.0" font-size="12" text-anchor="start" fill="#333" font-weight="normal" font-family="Helvetica,Arial,sans-serif">+5V and GND from the ESP32-S3</text>
+<text x="710.0" y="214.0" font-size="12" text-anchor="start" fill="#333" font-weight="normal" font-family="Helvetica,Arial,sans-serif">board's 5V and GND pins.</text>
+<text x="30.0" y="330.0" font-size="14" text-anchor="start" fill="#111" font-weight="bold" font-family="Helvetica,Arial,sans-serif">Channel A: audio channel 0, the higher-pitched string</text>
+<path d="M280.0 405.0 L280.0 505.0 L370.0 455.0 L280.0 405.0" stroke="#111" stroke-width="1.6" fill="#f6f8fa" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="288.0" y="433.0" font-size="16" text-anchor="start" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">+</text>
+<text x="288.0" y="487.0" font-size="16" text-anchor="start" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">–</text>
+<text x="310.0" y="460.0" font-size="12" text-anchor="start" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">U1A</text>
+<text x="274.0" y="423.0" font-size="11" text-anchor="end" fill="#666" font-weight="normal" font-family="Helvetica,Arial,sans-serif">3</text>
+<text x="274.0" y="477.0" font-size="11" text-anchor="end" fill="#666" font-weight="normal" font-family="Helvetica,Arial,sans-serif">2</text>
+<text x="374.0" y="449.0" font-size="11" text-anchor="start" fill="#666" font-weight="normal" font-family="Helvetica,Arial,sans-serif">1</text>
+<line x1="280.0" y1="428.0" x2="150.0" y2="428.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<rect x="90.0" y="416.0" width="60.0" height="24.0" stroke="#111" fill="#fff7e6" stroke-width="1.6" rx="0"/>
+<text x="120.0" y="432.0" font-size="12" text-anchor="middle" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">coil A</text>
+<text x="120.0" y="409.0" font-size="11" text-anchor="middle" fill="#666" font-weight="normal" font-family="Helvetica,Arial,sans-serif">~180 Ω, twisted pair</text>
+<line x1="90.0" y1="428.0" x2="60.0" y2="428.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="56.0" y="432.0" font-size="13" text-anchor="end" fill="#0a58ca" font-weight="bold" font-family="Helvetica,Arial,sans-serif">VREF</text>
+<circle cx="230.0" cy="428.0" r="3.0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="223.0" y="372.0" width="14.0" height="36.0" stroke="#111" fill="#fff" stroke-width="1.6" rx="0"/>
+<line x1="230.0" y1="362.0" x2="230.0" y2="372.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="230.0" y1="408.0" x2="230.0" y2="418.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="218.0" y="394.0" font-size="12" text-anchor="end" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">R3A 100k</text>
+<line x1="230.0" y1="428.0" x2="230.0" y2="418.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="230.0" y="358.0" font-size="13" text-anchor="middle" fill="#0a58ca" font-weight="bold" font-family="Helvetica,Arial,sans-serif">VREF</text>
+<line x1="370.0" y1="455.0" x2="560.0" y2="455.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<circle cx="410.0" cy="455.0" r="3.0" fill="#111" stroke="none" stroke-width="1"/>
+<line x1="410.0" y1="455.0" x2="410.0" y2="550.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<rect x="307.0" y="543.0" width="36.0" height="14.0" stroke="#111" fill="#fff" stroke-width="1.6" rx="0"/>
+<line x1="240.0" y1="550.0" x2="307.0" y2="550.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="343.0" y1="550.0" x2="410.0" y2="550.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="325.0" y="538.0" font-size="12" text-anchor="middle" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">R4A 22k (Rf)</text>
+<line x1="240.0" y1="482.0" x2="280.0" y2="482.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="240.0" y1="482.0" x2="240.0" y2="550.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<circle cx="240.0" cy="550.0" r="3.0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="233.0" y="566.0" width="14.0" height="36.0" stroke="#111" fill="#fff" stroke-width="1.6" rx="0"/>
+<line x1="240.0" y1="556.0" x2="240.0" y2="566.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="240.0" y1="602.0" x2="240.0" y2="612.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="228.0" y="588.0" font-size="12" text-anchor="end" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">R5A 1k (Rg)</text>
+<line x1="240.0" y1="612.0" x2="240.0" y2="628.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="240.0" y1="636.0" x2="240.0" y2="652.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="229.0" y1="628.0" x2="251.0" y2="628.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<line x1="229.0" y1="636.0" x2="251.0" y2="636.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<text x="224.0" y="624.0" font-size="13" text-anchor="end" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">+</text>
+<text x="224.0" y="636.0" font-size="12" text-anchor="end" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">C3A 10 µF</text>
+<line x1="240.0" y1="652.0" x2="240.0" y2="660.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="230.0" y1="660.0" x2="250.0" y2="660.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="234.0" y1="664.0" x2="246.0" y2="664.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="238.0" y1="668.0" x2="242.0" y2="668.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<rect x="452.0" y="448.0" width="36.0" height="14.0" stroke="#111" fill="#fff" stroke-width="1.6" rx="0"/>
+<line x1="440.0" y1="455.0" x2="452.0" y2="455.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="488.0" y1="455.0" x2="500.0" y2="455.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="470.0" y="443.0" font-size="12" text-anchor="middle" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">R6A 1k</text>
+<line x1="560.0" y1="455.0" x2="576.0" y2="455.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="584.0" y1="455.0" x2="600.0" y2="455.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="576.0" y1="444.0" x2="576.0" y2="466.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<line x1="584.0" y1="444.0" x2="584.0" y2="466.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<text x="580.0" y="439.0" font-size="12" text-anchor="middle" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">C4A 1 µF film</text>
+<line x1="600.0" y1="455.0" x2="630.0" y2="455.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="634.0" y="459.0" font-size="13" text-anchor="start" fill="#0a58ca" font-weight="bold" font-family="Helvetica,Arial,sans-serif">PCM1808 LIN</text>
+<text x="30.0" y="700.0" font-size="14" text-anchor="start" fill="#111" font-weight="bold" font-family="Helvetica,Arial,sans-serif">Channel B: audio channel 1, the lower-pitched string</text>
+<path d="M280.0 775.0 L280.0 875.0 L370.0 825.0 L280.0 775.0" stroke="#111" stroke-width="1.6" fill="#f6f8fa" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="288.0" y="803.0" font-size="16" text-anchor="start" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">+</text>
+<text x="288.0" y="857.0" font-size="16" text-anchor="start" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">–</text>
+<text x="310.0" y="830.0" font-size="12" text-anchor="start" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">U1B</text>
+<text x="274.0" y="793.0" font-size="11" text-anchor="end" fill="#666" font-weight="normal" font-family="Helvetica,Arial,sans-serif">5</text>
+<text x="274.0" y="847.0" font-size="11" text-anchor="end" fill="#666" font-weight="normal" font-family="Helvetica,Arial,sans-serif">6</text>
+<text x="374.0" y="819.0" font-size="11" text-anchor="start" fill="#666" font-weight="normal" font-family="Helvetica,Arial,sans-serif">7</text>
+<line x1="280.0" y1="798.0" x2="150.0" y2="798.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<rect x="90.0" y="786.0" width="60.0" height="24.0" stroke="#111" fill="#fff7e6" stroke-width="1.6" rx="0"/>
+<text x="120.0" y="802.0" font-size="12" text-anchor="middle" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">coil B</text>
+<text x="120.0" y="779.0" font-size="11" text-anchor="middle" fill="#666" font-weight="normal" font-family="Helvetica,Arial,sans-serif">~180 Ω, twisted pair</text>
+<line x1="90.0" y1="798.0" x2="60.0" y2="798.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="56.0" y="802.0" font-size="13" text-anchor="end" fill="#0a58ca" font-weight="bold" font-family="Helvetica,Arial,sans-serif">VREF</text>
+<circle cx="230.0" cy="798.0" r="3.0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="223.0" y="742.0" width="14.0" height="36.0" stroke="#111" fill="#fff" stroke-width="1.6" rx="0"/>
+<line x1="230.0" y1="732.0" x2="230.0" y2="742.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="230.0" y1="778.0" x2="230.0" y2="788.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="218.0" y="764.0" font-size="12" text-anchor="end" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">R3B 100k</text>
+<line x1="230.0" y1="798.0" x2="230.0" y2="788.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="230.0" y="728.0" font-size="13" text-anchor="middle" fill="#0a58ca" font-weight="bold" font-family="Helvetica,Arial,sans-serif">VREF</text>
+<line x1="370.0" y1="825.0" x2="560.0" y2="825.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<circle cx="410.0" cy="825.0" r="3.0" fill="#111" stroke="none" stroke-width="1"/>
+<line x1="410.0" y1="825.0" x2="410.0" y2="920.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<rect x="307.0" y="913.0" width="36.0" height="14.0" stroke="#111" fill="#fff" stroke-width="1.6" rx="0"/>
+<line x1="240.0" y1="920.0" x2="307.0" y2="920.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="343.0" y1="920.0" x2="410.0" y2="920.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="325.0" y="908.0" font-size="12" text-anchor="middle" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">R4B 22k (Rf)</text>
+<line x1="240.0" y1="852.0" x2="280.0" y2="852.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="240.0" y1="852.0" x2="240.0" y2="920.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<circle cx="240.0" cy="920.0" r="3.0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="233.0" y="936.0" width="14.0" height="36.0" stroke="#111" fill="#fff" stroke-width="1.6" rx="0"/>
+<line x1="240.0" y1="926.0" x2="240.0" y2="936.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="240.0" y1="972.0" x2="240.0" y2="982.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="228.0" y="958.0" font-size="12" text-anchor="end" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">R5B 1k (Rg)</text>
+<line x1="240.0" y1="982.0" x2="240.0" y2="998.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="240.0" y1="1006.0" x2="240.0" y2="1022.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="229.0" y1="998.0" x2="251.0" y2="998.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<line x1="229.0" y1="1006.0" x2="251.0" y2="1006.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<text x="224.0" y="994.0" font-size="13" text-anchor="end" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">+</text>
+<text x="224.0" y="1006.0" font-size="12" text-anchor="end" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">C3B 10 µF</text>
+<line x1="240.0" y1="1022.0" x2="240.0" y2="1030.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="230.0" y1="1030.0" x2="250.0" y2="1030.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="234.0" y1="1034.0" x2="246.0" y2="1034.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<line x1="238.0" y1="1038.0" x2="242.0" y2="1038.0" stroke="#111" stroke-width="2" stroke-linecap="round" />
+<rect x="452.0" y="818.0" width="36.0" height="14.0" stroke="#111" fill="#fff" stroke-width="1.6" rx="0"/>
+<line x1="440.0" y1="825.0" x2="452.0" y2="825.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="488.0" y1="825.0" x2="500.0" y2="825.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="470.0" y="813.0" font-size="12" text-anchor="middle" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">R6B 1k</text>
+<line x1="560.0" y1="825.0" x2="576.0" y2="825.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="584.0" y1="825.0" x2="600.0" y2="825.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<line x1="576.0" y1="814.0" x2="576.0" y2="836.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<line x1="584.0" y1="814.0" x2="584.0" y2="836.0" stroke="#111" stroke-width="2.2" stroke-linecap="round" />
+<text x="580.0" y="809.0" font-size="12" text-anchor="middle" fill="#111" font-weight="normal" font-family="Helvetica,Arial,sans-serif">C4B 1 µF film</text>
+<line x1="600.0" y1="825.0" x2="630.0" y2="825.0" stroke="#111" stroke-width="1.6" stroke-linecap="round" />
+<text x="634.0" y="829.0" font-size="13" text-anchor="start" fill="#0a58ca" font-weight="bold" font-family="Helvetica,Arial,sans-serif">PCM1808 RIN</text>
+</svg>
