@@ -1,0 +1,17 @@
+# PlatformIO
+.pio/
+.vscode/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Node
+node_modules/
+dist/
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+# OS
+.DS_Store
