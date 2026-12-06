@@ -5,7 +5,7 @@
 
 import * as alphaTab from '@coderline/alphatab';
 import { Flag, MAX_EVENTS, MAX_FRET, STRING_COUNT } from '../protocol/constants';
-import { encodeSongBlob, type NoteEvent } from '../protocol/codec';
+import type { NoteEvent } from '../protocol/codec';
 import type { Bar, Song } from './types';
 
 type Score = alphaTab.model.Score;
@@ -23,7 +23,11 @@ export interface TrackInfo {
 
 /** Parses Guitar Pro (.gp3 to .gp, .gpx), MusicXML (.xml, .musicxml, .mxl) or alphaTex bytes. */
 export function parseTabFile(bytes: Uint8Array): Score {
-  return alphaTab.importer.ScoreLoader.loadScoreFromBytes(bytes, new alphaTab.Settings());
+  try {
+    return alphaTab.importer.ScoreLoader.loadScoreFromBytes(bytes, new alphaTab.Settings());
+  } catch {
+    throw new Error('It does not look like a Guitar Pro or MusicXML file.');
+  }
 }
 
 export function parseAlphaTex(tex: string): Score {
@@ -204,14 +208,4 @@ function noteFlags(note: Note): number {
   return flags;
 }
 
-/** The bytes the guitar stores for this song (docs/spec/note-events.md). */
-export function songToBlob(song: Song): Uint8Array {
-  return encodeSongBlob({
-    songId: song.id,
-    bpm: song.bpm,
-    durationMs: song.durationMs,
-    tuning: song.tuning,
-    capo: song.capo,
-    events: song.events,
-  });
-}
+export { songToBlob } from './blob';
