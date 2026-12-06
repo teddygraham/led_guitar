@@ -200,10 +200,23 @@ describe('follow mode scoring', () => {
     expect(results).toHaveLength(1);
   });
 
-  test('wrong fret on the right string reports the fret played', () => {
-    guitar.advance(1000);
+  test('a wrong fret is reported but the note stays open until hit or missed', () => {
+    guitar.advance(990);
     guitar.pluck(6, 5);
-    expect(results).toEqual([{ eventIndex: 0, result: Result.Wrong, playedFret: 5, offsetMs: 0 }]);
+    expect(results).toEqual([{ eventIndex: 0, result: Result.Wrong, playedFret: 5, offsetMs: -10 }]);
+    guitar.advance(40);
+    guitar.pluck(6, 3); // corrected in time
+    guitar.advance(970);
+    guitar.pluck(5, 4);
+    guitar.pluck(5, 1);
+    guitar.advance(500); // never corrected
+    expect(outcomes()).toEqual([
+      [0, Result.Wrong],
+      [0, Result.Hit],
+      [1, Result.Wrong],
+      [1, Result.Wrong],
+      [1, Result.Miss],
+    ]);
   });
 
   test('picking another string, or picking far from any note, reports nothing', () => {
@@ -371,7 +384,8 @@ describe('simulated player', () => {
     await client.play();
     run(52000, player);
     const count = (r: number) => results.filter((x) => x.result === r).length;
-    expect(results).toHaveLength(200);
+    // Each note ends with exactly one hit or miss; wrong records come extra.
+    expect(count(Result.Hit) + count(Result.Miss)).toBe(200);
     expect(count(Result.Hit)).toBeGreaterThan(90);
     expect(count(Result.Hit)).toBeLessThan(150);
     expect(count(Result.Miss)).toBeGreaterThan(10);

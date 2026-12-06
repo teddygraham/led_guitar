@@ -110,7 +110,7 @@ export class SimulatedGuitar {
   private brightness = 255;
   private palette = 0;
 
-  /** Per event: Pending, Skipped, or a Result. */
+  /** Per event: Pending, Skipped, or its final Result (hit or miss). */
   private outcome = new Uint8Array(0);
   /** First event that might still be pending. */
   private cursor = 0;
@@ -460,14 +460,11 @@ export class SimulatedGuitar {
       const offset = this.mode === Mode.Wait ? 0 : (this.positionMs - song.events[exact].startMs) / rate;
       this.resolve(exact, Result.Hit, offset, null);
     } else if (sameString >= 0) {
+      // A wrong fret is reported but never closes the event: the note stays
+      // expected until it is hit or (in follow mode) its window passes.
       this.flashes.push({ string, fret, kind: 'wrong', startedAt: this.clockMs });
-      if (this.mode === Mode.Wait) {
-        // Wait mode keeps expecting the note; the app is told about the slip.
-        this.resultQueue.push({ eventIndex: sameString, result: Result.Wrong, playedFret: fret, offsetMs: 0 });
-      } else {
-        const offset = (this.positionMs - song.events[sameString].startMs) / rate;
-        this.resolve(sameString, Result.Wrong, offset, fret);
-      }
+      const offset = this.mode === Mode.Wait ? 0 : (this.positionMs - song.events[sameString].startMs) / rate;
+      this.resultQueue.push({ eventIndex: sameString, result: Result.Wrong, playedFret: fret, offsetMs: offset });
     }
     this.flushResults();
   }

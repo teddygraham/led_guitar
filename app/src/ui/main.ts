@@ -340,17 +340,29 @@ function finishRun(): void {
   renderHistory();
 }
 
+/**
+ * Every scored note ends with one hit or miss; wrong-note records may come
+ * before it. A note counts as "wrong" if it had any wrong record, as "hit"
+ * only if it was hit cleanly, and as "missed" if nothing was played.
+ */
 function onResults(results: NoteResult[]): void {
   for (const r of results) {
-    if (r.result === Result.Hit) {
-      run.hits++;
-      pass.hits++;
-      if (status?.mode === Mode.Follow) run.offsets.push(r.offsetMs);
-    } else {
-      if (r.result === Result.Wrong) run.wrong++;
-      else run.misses++;
-      pass.bad++;
-      slipped.add(r.eventIndex);
+    const hadSlip = slipped.has(r.eventIndex);
+    if (r.result === Result.Wrong) {
+      if (!hadSlip) {
+        slipped.add(r.eventIndex);
+        run.wrong++;
+        pass.bad++;
+      }
+    } else if (!hadSlip) {
+      if (r.result === Result.Hit) {
+        run.hits++;
+        pass.hits++;
+        if (status?.mode === Mode.Follow) run.offsets.push(r.offsetMs);
+      } else {
+        run.misses++;
+        pass.bad++;
+      }
     }
     outcome.set(r.eventIndex, r.result);
   }
