@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LED Guitar</title>
+    <link rel="stylesheet" href="/src/ui/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>LED Guitar</h1>
+      <span id="connection" class="chip">Connecting</span>
+      <span class="spacer"></span>
+      <button id="bt-connect" class="quiet">Connect a Bluetooth guitar</button>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Songs</h2>
+            <button id="import" class="primary small">Import tab</button>
+            <input id="file" type="file" hidden accept=".gp,.gp3,.gp4,.gp5,.gpx,.xml,.musicxml,.mxl" />
+          </div>
+          <ul id="library" class="library"></ul>
+          <p class="hint">Guitar Pro (.gp, .gp3 to .gp5, .gpx) or MusicXML with a tab staff. You can also drop a file anywhere.</p>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head"><h2>Score</h2><span id="run-label" class="muted"></span></div>
+          <div class="score-grid">
+            <div><b id="s-accuracy">–</b><span>accuracy</span></div>
+            <div><b id="s-hits">0</b><span>hit</span></div>
+            <div><b id="s-wrong">0</b><span>wrong</span></div>
+            <div><b id="s-miss">0</b><span>missed</span></div>
+          </div>
+          <p id="s-timing" class="hint">Timing shows here once you hit a few notes.</p>
+          <h3>History</h3>
+          <ul id="history" class="history"></ul>
+        </section>
+      </aside>
+
+      <main>
+        <section class="panel">
+          <div class="song-head">
+            <div>
+              <h2 id="song-title">No song</h2>
+              <p id="song-meta" class="muted"></p>
+            </div>
+            <div id="upload" class="upload" hidden>
+              <span id="upload-label">Uploading</span>
+              <progress id="upload-bar" max="1" value="0"></progress>
+            </div>
+          </div>
+          <ul id="warnings" class="warnings"></ul>
+
+          <div class="fretboard-wrap">
+            <canvas id="fretboard"></canvas>
+            <p id="fretboard-note" class="hint"></p>
+          </div>
+
+          <canvas id="tab"></canvas>
+          <canvas id="overview"></canvas>
+          <p class="hint" id="loop-hint">Click a bar to jump there. Drag across bars to loop them.</p>
+        </section>
+
+        <section class="panel controls">
+          <div class="row">
+            <button id="play" class="primary big" disabled>Play</button>
+            <button id="restart" disabled title="Back to the start of the loop or song">Restart</button>
+            <button id="back-bar" disabled>Back one bar</button>
+            <span id="time" class="time">0:00 / 0:00</span>
+            <span class="spacer"></span>
+            <span id="loop-label" class="muted"></span>
+            <button id="loop-clear" hidden>Clear loop</button>
+          </div>
+
+          <div class="row">
+            <label class="field grow">
+              <span>Tempo <b id="tempo-value">100%</b></span>
+              <input id="tempo" type="range" min="25" max="150" step="5" value="100" />
+            </label>
+            <label class="check">
+              <input id="auto-tempo" type="checkbox" />
+              Raise 5% after each clean loop
+            </label>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <span>Mode</span>
+              <div class="segmented" id="mode">
+                <button data-mode="0" class="on" title="The song plays and scores you as it goes">Follow</button>
+                <button data-mode="1" title="The song waits on each note until you play it">Wait</button>
+                <button data-mode="2" title="The lights play the song, with no scoring">Listen</button>
+              </div>
+            </div>
+            <label class="field">
+              <span>Count-in</span>
+              <select id="count-in">
+                <option value="0">Off</option>
+                <option value="2">2 beats</option>
+                <option value="4">4 beats</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Colors</span>
+              <select id="palette">
+                <option value="0">Default</option>
+                <option value="1">Red-green safe</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Brightness</span>
+              <input id="brightness" type="range" min="20" max="255" value="255" />
+            </label>
+          </div>
+        </section>
+
+        <section class="panel" id="sim-panel">
+          <div class="panel-head"><h2>Simulated guitar</h2></div>
+          <div class="row">
+            <label class="check">
+              <input id="auto-player" type="checkbox" />
+              Simulated player plays along
+            </label>
+            <label class="field grow">
+              <span>Player accuracy <b id="accuracy-value">90%</b></span>
+              <input id="accuracy" type="range" min="40" max="100" step="5" value="90" />
+            </label>
+          </div>
+          <p class="hint">No hardware needed: this guitar runs in the page and speaks the same Bluetooth messages the real one will. Click the fretboard to pick a note yourself.</p>
+        </section>
+
+        <p id="footer" class="hint footer"></p>
+      </main>
+    </div>
+
+    <dialog id="track-dialog">
+      <form method="dialog">
+        <h2>Which track?</h2>
+        <p class="muted" id="track-file"></p>
+        <select id="track-select" size="6"></select>
+        <div class="row end">
+          <button value="cancel">Cancel</button>
+          <button value="ok" class="primary">Import</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" class="toast" hidden></div>
+    <script type="module" src="/src/ui/main.ts"></script>
+  </body>
+</html>
